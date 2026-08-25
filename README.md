@@ -3,522 +3,535 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Grade 2 Robotics - Week-by-Week Lesson Plan</title>
+<title>Grade 2 Robotics Lesson Plan</title>
 <style>
-  @import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap');
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  body { font-family: 'Nunito', sans-serif; background: #f8f9fa; color: #2d3748; line-height: 1.7; }
-  .container { max-width: 1100px; margin: 0 auto; padding: 40px 20px; }
-  .header { text-align: center; padding: 50px 30px; background: linear-gradient(135deg, #4ECDC4, #44a8a0); border-radius: 20px; margin-bottom: 40px; color: white; }
-  .header h1 { font-size: 2.8em; font-weight: 800; margin-bottom: 10px; text-shadow: 2px 2px 4px rgba(0,0,0,0.2); }
-  .header p { font-size: 1.3em; opacity: 0.95; }
-  .term-section { margin-bottom: 50px; }
-  .term-header { display: flex; align-items: center; gap: 15px; margin-bottom: 25px; padding-bottom: 15px; border-bottom: 3px solid; }
-  .term-1 { border-color: #4ECDC4; } .term-1 .term-badge { background: #4ECDC4; }
-  .term-2 { border-color: #FF6B6B; } .term-2 .term-badge { background: #FF6B6B; }
-  .term-3 { border-color: #FFD700; } .term-3 .term-badge { background: #FFD700; color: #333; }
-  .term-4 { border-color: #a78bfa; } .term-4 .term-badge { background: #a78bfa; }
-  .term-badge { color: white; padding: 8px 20px; border-radius: 30px; font-weight: 800; font-size: 0.9em; }
-  .term-title { font-size: 1.8em; font-weight: 700; }
-  .week-card { background: white; border-radius: 16px; padding: 25px 30px; margin-bottom: 18px; box-shadow: 0 4px 20px rgba(0,0,0,0.06); border-left: 5px solid; transition: transform 0.2s; }
-  .week-card:hover { transform: translateX(5px); }
-  .week-card.t1 { border-left-color: #4ECDC4; } .week-card.t2 { border-left-color: #FF6B6B; }
-  .week-card.t3 { border-left-color: #FFD700; } .week-card.t4 { border-left-color: #a78bfa; }
-  .week-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; }
-  .week-num { font-size: 1.3em; font-weight: 800; color: #2d3748; }
-  .week-topic { font-size: 1.1em; font-weight: 700; color: #4a5568; margin-bottom: 10px; }
-  .week-details { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; }
-  .detail-box { background: #f7fafc; padding: 12px 15px; border-radius: 10px; }
-  .detail-box strong { display: block; color: #2d3748; margin-bottom: 4px; font-size: 0.85em; text-transform: uppercase; letter-spacing: 0.5px; }
-  .detail-box span { color: #4a5568; font-size: 0.95em; }
-  .materials-tag { display: inline-block; background: #e2e8f0; padding: 3px 10px; border-radius: 12px; font-size: 0.8em; margin: 2px; color: #4a5568; }
-  .assessment-box { background: linear-gradient(135deg, #fff5f5, #fffbeb); border: 1px dashed #fc8181; padding: 15px; border-radius: 12px; margin-top: 12px; }
-  .assessment-box strong { color: #c53030; }
-  .project-banner { background: linear-gradient(135deg, #667eea, #764ba2); color: white; padding: 30px; border-radius: 16px; text-align: center; margin: 30px 0; }
-  .project-banner h3 { font-size: 1.6em; margin-bottom: 10px; }
-  .print-btn { position: fixed; bottom: 30px; right: 30px; background: #2d3748; color: white; padding: 15px 30px; border-radius: 50px; font-weight: 700; border: none; cursor: pointer; box-shadow: 0 8px 30px rgba(0,0,0,0.3); font-size: 1em; }
-  .print-btn:hover { background: #1a202c; }
-  @media print { .print-btn { display: none; } body { background: white; } .week-card { box-shadow: none; border: 1px solid #e2e8f0; break-inside: avoid; } }
+body { font-family: 'Segoe UI', system-ui, sans-serif; line-height: 1.7; color: #222; max-width: 900px; margin: 0 auto; padding: 40px 20px; background: #fafafa; }
+h1 { font-size: 2.2rem; text-align: center; margin-bottom: 8px; }
+.subtitle { text-align: center; color: #666; font-size: 1.05rem; margin-bottom: 30px; }
+.term-header { background: linear-gradient(90deg, #FF6F00, #E65100); color: white; padding: 18px 24px; border-radius: 12px; margin: 40px 0 20px; }
+.term-header h2 { margin: 0; font-size: 1.4rem; }
+.term-header p { margin: 4px 0 0; opacity: 0.9; font-size: 0.95rem; }
+.week { background: white; border-radius: 12px; padding: 24px; margin-bottom: 20px; box-shadow: 0 2px 10px rgba(0,0,0,0.06); }
+.week-header { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; border-bottom: 2px solid #f0f0f0; padding-bottom: 10px; }
+.week-header h3 { margin: 0; font-size: 1.25rem; color: #FF6F00; }
+.week-tag { background: #FFF3E0; color: #FF6F00; padding: 3px 12px; border-radius: 20px; font-size: 0.75rem; font-weight: 700; text-transform: uppercase; }
+.section { margin: 10px 0; }
+.section strong { color: #E3000B; display: inline-block; min-width: 140px; }
+.section p { margin: 4px 0; }
+.exit-ticket { background: #FFF8E1; border-left: 4px solid #FFD500; padding: 12px 16px; margin-top: 14px; border-radius: 0 8px 8px 0; }
+.exit-ticket strong { color: #5D4037; }
+.materials { background: #f4f4f4; padding: 10px 14px; border-radius: 8px; margin-top: 12px; font-size: 0.9rem; color: #555; }
+.materials strong { color: #333; }
+.check-in { background: #E8F5E9; border-left: 4px solid #00852B; padding: 12px 16px; margin-top: 14px; border-radius: 0 8px 8px 0; }
+.check-in strong { color: #1B5E20; }
+.assessment { background: #F3E5F5; border-left: 4px solid #7B1FA2; padding: 12px 16px; margin-top: 14px; border-radius: 0 8px 8px 0; }
+.assessment strong { color: #4A148C; }
+.summary { background: white; padding: 20px; border-radius: 12px; text-align: center; margin-top: 30px; box-shadow: 0 2px 10px rgba(0,0,0,0.06); }
 </style>
 <base target="_blank">
 </head>
 <body>
-<div class="container">
-  <div class="header">
-    <h1>🌿 Grade 2 Robotics Lesson Plan</h1>
-    <p>36 Weeks • SPIKE Essential • Icon Blocks • 2026-2027 Academic Year</p>
-  </div>
 
-  <!-- TERM 1: Amazing Amusement Park -->
-  <div class="term-section">
-    <div class="term-header term-1">
-      <span class="term-badge">TERM 1</span>
-      <span class="term-title">Amazing Amusement Park (Weeks 1–8)</span>
-    </div>
+<h1>🤖 Grade 2 Robotics Lesson Plan</h1>
+<p class="subtitle">SPIKE Essential • Icon Blocks | 36 Weeks | 2026-2027</p>
 
-    <div class="week-card t1">
-      <div class="week-header"><span class="week-num">Week 1: Welcome Back, Robot Builders!</span><span style="color:#4ECDC4;font-weight:700;">🚀 Launch</span></div>
-      <div class="week-topic">Review of Grade 1 concepts and introduction to new challenges</div>
-      <div class="week-details">
-        <div class="detail-box"><strong>Learning Objective</strong><span>Students recall 3 things they learned in Grade 1 robotics</span></div>
-        <div class="detail-box"><strong>Activity</strong><span>"Robot Memory" — share one thing you remember, build it in 5 minutes, explain to a new partner</span></div>
-        <div class="detail-box"><strong>Build</strong><span>Rebuild a simple driving base from memory (picture instructions only)</span></div>
-        <div class="detail-box"><strong>Code</strong><span>Review: create a 4-block sequence with movement, light, and sound</span></div>
-      </div>
-      <div style="margin-top:10px;"><span class="materials-tag">SPIKE Essential Set</span><span class="materials-tag">Review Cards</span><span class="materials-tag">Timer</span></div>
-      <div class="assessment-box"><strong>Exit Ticket:</strong> Draw one robot you built last year and one thing you want to build this year.</div>
-    </div>
-
-    <div class="week-card t1">
-      <div class="week-header"><span class="week-num">Week 2: Strong and Stable</span><span style="color:#4ECDC4;font-weight:700;">🏗️ Engineering</span></div>
-      <div class="week-topic">Building stable structures that don't fall over</div>
-      <div class="week-details">
-        <div class="detail-box"><strong>Learning Objective</strong><span>Students explain why wide bases are more stable than tall narrow ones</span></div>
-        <div class="detail-box"><strong>Activity</strong><span>"Tower Test" — build a tower, blow on it. Redesign until it survives the "wind test."</span></div>
-        <div class="detail-box"><strong>Build</strong><span>Stable platform for a future ride (wide base, low center of gravity)</span></div>
-        <div class="detail-box"><strong>Code</strong><span>Program hub lights to show "stable" (green) or "wobbly" (red)</span></div>
-      </div>
-      <div class="assessment-box"><strong>Exit Ticket:</strong> Which tower survived the wind test — the tall skinny one or the short wide one?</div>
-    </div>
-
-    <div class="week-card t1">
-      <div class="week-header"><span class="week-num">Week 3: Spinning with Gears</span><span style="color:#4ECDC4;font-weight:700;">⚙️ Mechanics</span></div>
-      <div class="week-topic">Introduction to gears and how they transfer motion</div>
-      <div class="week-details">
-        <div class="detail-box"><strong>Learning Objective</strong><span>Students connect two gears and observe that they spin in opposite directions</span></div>
-        <div class="detail-box"><strong>Activity</strong><span>"Gear Train" — connect 2, 3, then 4 gears. Which way does the last one spin?</span></div>
-        <div class="detail-box"><strong>Build</strong><span>Simple gear train attached to motor</span></div>
-        <div class="detail-box"><strong>Code</strong><span>Motor on → observe gear motion. Try different gear sizes.</span></div>
-      </div>
-      <div class="assessment-box"><strong>Exit Ticket:</strong> If the first gear spins clockwise, which way does the second gear spin?</div>
-    </div>
-
-    <div class="week-card t1">
-      <div class="week-header"><span class="week-num">Week 4: Carousel Design</span><span style="color:#4ECDC4;font-weight:700;">🎠 Build</span></div>
-      <div class="week-topic">Building a working carousel with seats for minifigures</div>
-      <div class="week-details">
-        <div class="detail-box"><strong>Learning Objective</strong><span>Students build a rotating platform with at least 2 minifigure seats</span></div>
-        <div class="detail-box"><strong>Activity</strong><span>"Seat Challenge" — minifigures must stay seated at full speed. Test and redesign.</span></div>
-        <div class="detail-box"><strong>Build</strong><span>Carousel base, central axle, rotating platform with seats</span></div>
-        <div class="detail-box"><strong>Code</strong><span>Motor spin + colored lights. Test slow, medium, fast speeds.</span></div>
-      </div>
-      <div class="assessment-box"><strong>Exit Ticket:</strong> How did you keep the minifigures from falling off?</div>
-    </div>
-
-    <div class="week-card t1">
-      <div class="week-header"><span class="week-num">Week 5: Ride Themes & Stories</span><span style="color:#4ECDC4;font-weight:700;">🎨 Creative</span></div>
-      <div class="week-topic">Creating backstories and themes for amusement park rides</div>
-      <div class="week-details">
-        <div class="detail-box"><strong>Learning Objective</strong><span>Students write a 3-sentence story about their ride and its riders</span></div>
-        <div class="detail-box"><strong>Activity</strong><span>"Story Time" — who rides your carousel? Where are they going? What happens?</span></div>
-        <div class="detail-box"><strong>Build</strong><span>Add theme decorations (space, jungle, castle, ocean)</span></div>
-        <div class="detail-box"><strong>Code</strong><span>Themed sounds and lights (jungle = green + animal sounds)</span></div>
-      </div>
-      <div class="assessment-box"><strong>Exit Ticket:</strong> Write one sentence about who is riding your carousel today.</div>
-    </div>
-
-    <div class="week-card t1">
-      <div class="week-header"><span class="week-num">Week 6: Testing & Improving</span><span style="color:#4ECDC4;font-weight:700;">🧪 Test</span></div>
-      <div class="week-topic">Engineering design process: test, identify problems, improve</div>
-      <div class="week-details">
-        <div class="detail-box"><strong>Learning Objective</strong><span>Students test their ride, identify one problem, and make one improvement</span></div>
-        <div class="detail-box"><strong>Activity</strong><span>"Test 3, Fix 1" — run ride 3 times, note one thing that breaks or wobbles, fix it</span></div>
-        <div class="detail-box"><strong>Build</strong><span>Reinforce weak points, add stability features</span></div>
-        <div class="detail-box"><strong>Code</strong><span>Adjust motor speed for smooth operation</span></div>
-      </div>
-      <div class="assessment-box"><strong>Exit Ticket:</strong> What was wrong with your ride? What did you change to fix it?</div>
-    </div>
-
-    <div class="week-card t1">
-      <div class="week-header"><span class="week-num">Week 7: Park Map & Signage</span><span style="color:#4ECDC4;font-weight:700;">🗺️ Design</span></div>
-      <div class="week-topic">Creating a park map and ride signs</div>
-      <div class="week-details">
-        <div class="detail-box"><strong>Learning Objective</strong><span>Students create a labeled sign and place their ride on a class park map</span></div>
-        <div class="detail-box"><strong>Activity</strong><span>"Park Planner" — draw a map with paths, name your ride, create a sign with rules</span></div>
-        <div class="detail-box"><strong>Build</strong><span>Final ride polish and sign creation</span></div>
-        <div class="detail-box"><strong>Code</strong><span>Final program with welcoming light sequence</span></div>
-      </div>
-      <div class="assessment-box"><strong>Exit Ticket:</strong> What is the name of your ride? What does your sign say?</div>
-    </div>
-
-    <div class="week-card t1">
-      <div class="week-header"><span class="week-num">Week 8: Amusement Park Opening</span><span style="color:#4ECDC4;font-weight:700;">🏆 Showcase</span></div>
-      <div class="week-topic">Class amusement park with guided tours</div>
-      <div class="week-details">
-        <div class="detail-box"><strong>Learning Objective</strong><span>Students give a 1-minute tour of their ride to visiting students</span></div>
-        <div class="detail-box"><strong>Activity</strong><span>"Park Tour" — younger students visit, Grade 2 students are tour guides</span></div>
-        <div class="detail-box"><strong>Build</strong><span>Final display with map, sign, and ride</span></div>
-        <div class="detail-box"><strong>Code</strong><span>Live demonstrations</span></div>
-      </div>
-      <div class="assessment-box"><strong>Assessment:</strong> Visitor feedback stickers + teacher observation checklist.</div>
-    </div>
-  </div>
-
-  <!-- TERM 2: Science in Nature -->
-  <div class="term-section">
-    <div class="term-header term-2">
-      <span class="term-badge">TERM 2</span>
-      <span class="term-title">Science in Nature (Weeks 9–18)</span>
-    </div>
-
-    <div class="week-card t2">
-      <div class="week-header"><span class="week-num">Week 9: Nature Walk</span><span style="color:#FF6B6B;font-weight:700;">🌳 Explore</span></div>
-      <div class="week-topic">Observing nature and identifying materials in the environment</div>
-      <div class="week-details">
-        <div class="detail-box"><strong>Learning Objective</strong><span>Students collect and sort 5 natural objects by type (leaf, rock, stick, seed, flower)</span></div>
-        <div class="detail-box"><strong>Activity</strong><span>"Nature Detective" — walk around school grounds, collect items in bags, sort on return</span></div>
-        <div class="detail-box"><strong>Build</strong><span>Build a "collection tray" with LEGO dividers for sorting</span></div>
-        <div class="detail-box"><strong>Code</strong><span>Program robot to "announce" each category (sound + color for leaves, rocks, etc.)</span></div>
-      </div>
-      <div class="assessment-box"><strong>Exit Ticket:</strong> Draw the 5 things you collected. Label each one.</div>
-    </div>
-
-    <div class="week-card t2">
-      <div class="week-header"><span class="week-num">Week 10: Animal Homes</span><span style="color:#FF6B6B;font-weight:700;">🏠 Science</span></div>
-      <div class="week-topic">How animals build homes using materials from nature</div>
-      <div class="week-details">
-        <div class="detail-box"><strong>Learning Objective</strong><span>Students describe how 3 animals build homes and what materials they use</span></div>
-        <div class="detail-box"><strong>Activity</strong><span>"Home Builders" — watch videos of beavers, birds, spiders. Draw their homes.</span></div>
-        <div class="detail-box"><strong>Build</strong><span>Build a simple animal home (nest, burrow, or web) using LEGO</span></div>
-        <div class="detail-box"><strong>Code</strong><span>Program robot to "guard" the home (light turns on when something approaches)</span></div>
-      </div>
-      <div class="assessment-box"><strong>Exit Ticket:</strong> What material does a bird use to build a nest? What does a beaver use?</div>
-    </div>
-
-    <div class="week-card t2">
-      <div class="week-header"><span class="week-num">Week 11: Plant Life Cycle</span><span style="color:#FF6B6B;font-weight:700;">🌱 Biology</span></div>
-      <div class="week-topic">Understanding how plants grow from seed to flower</div>
-      <div class="week-details">
-        <div class="detail-box"><strong>Learning Objective</strong><span>Students sequence the 4 stages of a plant life cycle</span></div>
-        <div class="detail-box"><strong>Activity</strong><span>"Life Cycle Dance" — act out seed → sprout → plant → flower. Then program the robot to "grow."</span></div>
-        <div class="detail-box"><strong>Build</strong><span>Build a LEGO flower that "grows" using a lifting mechanism</span></div>
-        <div class="detail-box"><strong>Code</strong><span>Sequence: seed (small light) → sprout (medium light + motor up) → flower (big light + sound)</span></div>
-      </div>
-      <div class="assessment-box"><strong>Exit Ticket:</strong> Draw the 4 stages of a plant's life in order.</div>
-    </div>
-
-    <div class="week-card t2">
-      <div class="week-header"><span class="week-num">Week 12: Weather Watchers</span><span style="color:#FF6B6B;font-weight:700;">🌤️ Science</span></div>
-      <div class="week-topic">Observing and describing weather patterns</div>
-      <div class="week-details">
-        <div class="detail-box"><strong>Learning Objective</strong><span>Students describe 4 types of weather and how they affect daily life</span></div>
-        <div class="detail-box"><strong>Activity</strong><span>"Weather Station" — chart the weather for 5 days. Build a weather robot.</span></div>
-        <div class="detail-box"><strong>Build</strong><span>Weather robot with spinning weather vane or moving cloud</span></div>
-        <div class="detail-box"><strong>Code</strong><span>Different light colors for different weather: sun=yellow, rain=blue, snow=white, storm=flashing</span></div>
-      </div>
-      <div class="assessment-box"><strong>Exit Ticket:</strong> What color light means "rainy" for your weather robot?</div>
-    </div>
-
-    <div class="week-card t2">
-      <div class="week-header"><span class="week-num">Week 13: Recycling Sorter</span><span style="color:#FF6B6B;font-weight:700;">♻️ Environment</span></div>
-      <div class="week-topic">Understanding recycling and sorting materials</div>
-      <div class="week-details">
-        <div class="detail-box"><strong>Learning Objective</strong><span>Students sort classroom items into paper, plastic, and metal categories</span></div>
-        <div class="detail-box"><strong>Activity</strong><span>"Sort It!" — race to sort 15 items into correct bins. Timer challenge.</span></div>
-        <div class="detail-box"><strong>Build</strong><span>Build a recycling truck with compartments for different materials</span></div>
-        <div class="detail-box"><strong>Code</strong><span>Program truck to drive to each bin and "dump" (tilt mechanism)</span></div>
-      </div>
-      <div class="assessment-box"><strong>Exit Ticket:</strong> Is a juice box paper or plastic? How do you know?</div>
-    </div>
-
-    <div class="week-card t2">
-      <div class="week-header"><span class="week-num">Week 14: Water World</span><span style="color:#FF6B6B;font-weight:700;">💧 Science</span></div>
-      <div class="week-topic">Exploring water: where it comes from, where it goes</div>
-      <div class="week-details">
-        <div class="detail-box"><strong>Learning Objective</strong><span>Students describe the water cycle in simple terms (rain → river → ocean → cloud → rain)</span></div>
-        <div class="detail-box"><strong>Activity</strong><span>"Water Cycle Journey" — robot travels the cycle: rain (blue paper) → river (wavy line) → ocean (big blue area)</span></div>
-        <div class="detail-box"><strong>Build</strong><span>Water cycle map on floor using colored tape and paper</span></div>
-        <div class="detail-box"><strong>Code</strong><span>Robot follows the water cycle path with sounds at each stage</span></div>
-      </div>
-      <div class="assessment-box"><strong>Exit Ticket:</strong> Where does rain go after it falls? Draw the path.</div>
-    </div>
-
-    <div class="week-card t2">
-      <div class="week-header"><span class="week-num">Week 15: Animal Rescue Planning</span><span style="color:#FF6B6B;font-weight:700;">📋 Plan</span></div>
-      <div class="week-topic">Planning the Animal Rescue Team project</div>
-      <div class="week-details">
-        <div class="detail-box"><strong>Learning Objective</strong><span>Students choose an animal, design a habitat, and plan a rescue vehicle</span></div>
-        <div class="detail-box"><strong>Activity</strong><span>"Rescue Mission Brief" — receive scenario: storm damaged sanctuary! Teams choose animal and plan.</span></div>
-        <div class="detail-box"><strong>Build</strong><span>Begin habitat base structure</span></div>
-        <div class="detail-box"><strong>Code</strong><span>Plan vehicle movement (draw icon sequence)</span></div>
-      </div>
-      <div class="assessment-box"><strong>Exit Ticket:</strong> What animal is your team saving? What does its home need?</div>
-    </div>
-
-    <div class="week-card t2">
-      <div class="week-header"><span class="week-num">Week 16: Habitat Building</span><span style="color:#FF6B6B;font-weight:700;">🏗️ Build</span></div>
-      <div class="week-topic">Constructing safe animal habitats</div>
-      <div class="week-details">
-        <div class="detail-box"><strong>Learning Objective</strong><span>Students build a habitat that protects the animal from rain and sun</span></div>
-        <div class="detail-box"><strong>Activity</strong><span>"Rain Test" — sprinkle water on habitat. Does the animal stay dry? Redesign if needed.</span></div>
-        <div class="detail-box"><strong>Build</strong><span>Habitat with roof, walls, and floor. Must fit the animal.</span></div>
-        <div class="detail-box"><strong>Code</strong><span>Program a warning light for the habitat (flashes if "predator" approaches)</span></div>
-      </div>
-      <div class="assessment-box"><strong>Exit Ticket:</strong> How did you make sure your animal stays dry?</div>
-    </div>
-
-    <div class="week-card t2">
-      <div class="week-header"><span class="week-num">Week 17: Rescue Vehicle</span><span style="color:#FF6B6B;font-weight:700;">🚑 Build</span></div>
-      <div class="week-topic">Building vehicles to transport food and supplies</div>
-      <div class="week-details">
-        <div class="detail-box"><strong>Learning Objective</strong><span>Students build a vehicle that carries a small load and moves across the room</span></div>
-        <div class="detail-box"><strong>Activity</strong><span>"Delivery Challenge" — vehicle must carry 3 small bricks from "warehouse" to "sanctuary" without dropping</span></div>
-        <div class="detail-box"><strong>Build</strong><span>Vehicle with cargo bed or container</span></div>
-        <div class="detail-box"><strong>Code</strong><span>Program delivery route with stops at habitat</span></div>
-      </div>
-      <div class="assessment-box"><strong>Exit Ticket:</strong> How many bricks did your vehicle carry? Did any fall out?</div>
-    </div>
-
-    <div class="week-card t2">
-      <div class="week-header"><span class="week-num">Week 18: Rescue Mission Day</span><span style="color:#FF6B6B;font-weight:700;">🏆 Showcase</span></div>
-      <div class="week-topic">Demonstrating rescue missions to the class</div>
-      <div class="week-details">
-        <div class="detail-box"><strong>Learning Objective</strong><span>Students present their habitat and vehicle, explaining material choices</span></div>
-        <div class="detail-box"><strong>Activity</strong><span>"Mission Control" — each team presents: habitat safety test + vehicle delivery demo</span></div>
-        <div class="detail-box"><strong>Build</strong><span>Final display</span></div>
-        <div class="detail-box"><strong>Code</strong><span>Live demonstrations</span></div>
-      </div>
-      <div class="assessment-box"><strong>Assessment:</strong> Peer thumbs up/down on habitat safety and vehicle reliability. Teacher rubric.</div>
-    </div>
-  </div>
-
-  <!-- TERM 3: Great Adventures Advanced -->
-  <div class="term-section">
-    <div class="term-header term-3">
-      <span class="term-badge">TERM 3</span>
-      <span class="term-title">Great Adventures Advanced (Weeks 19–28)</span>
-    </div>
-
-    <div class="week-card t3">
-      <div class="week-header"><span class="week-num">Week 19: Storytelling with Loops</span><span style="color:#d69e00;font-weight:700;">📖 Story</span></div>
-      <div class="week-topic">Using loops to create repeating story elements</div>
-      <div class="week-details">
-        <div class="detail-box"><strong>Learning Objective</strong><span>Students use repeat blocks to make a story element happen multiple times</span></div>
-        <div class="detail-box"><strong>Activity</strong><span>"The Three Bears" — robot visits 3 houses, each with same action (knock, wait, enter). Use loop!</span></div>
-        <div class="detail-box"><strong>Build</strong><span>3 small houses or doors on a story mat</span></div>
-        <div class="detail-box"><strong>Code</strong><span>Repeat 3 times: [move → knock sound → light → wait]</span></div>
-      </div>
-      <div class="assessment-box"><strong>Exit Ticket:</strong> How many blocks did you save by using a loop instead of writing it 3 times?</div>
-    </div>
-
-    <div class="week-card t3">
-      <div class="week-header"><span class="week-num">Week 20: Character Design</span><span style="color:#d69e00;font-weight:700;">🎨 Creative</span></div>
-      <div class="week-topic">Designing unique robot characters with personalities</div>
-      <div class="week-details">
-        <div class="detail-box"><strong>Learning Objective</strong><span>Students give their robot a name, personality, and backstory</span></div>
-        <div class="detail-box"><strong>Activity</strong><span>"Character Profile" — draw your robot, name it, write 3 personality traits, design its "look"</span></div>
-        <div class="detail-box"><strong>Build</strong><span>Customize robot appearance to match character (colors, shapes, accessories)</span></div>
-        <div class="detail-box"><strong>Code</strong><span>Program a "introduction" sequence: lights, sounds, and movement that show personality</span></div>
-      </div>
-      <div class="assessment-box"><strong>Exit Ticket:</strong> What is your robot's name? Is it brave, silly, or smart?</div>
-    </div>
-
-    <div class="week-card t3">
-      <div class="week-header"><span class="week-num">Week 21: Adventure Maps</span><span style="color:#d69e00;font-weight:700;">🗺️ Design</span></div>
-      <div class="week-topic">Creating story maps with obstacles and challenges</div>
-      <div class="week-details">
-        <div class="detail-box"><strong>Learning Objective</strong><span>Students design a map with at least 3 obstacles for their robot to navigate</span></div>
-        <div class="detail-box"><strong>Activity</strong><span>"Map Makers" — large paper maps with start, finish, 3 obstacles, and 2 story stops</span></div>
-        <div class="detail-box"><strong>Build</strong><span>Obstacles: tunnel (books), bridge (ruler), mountain (pillow)</span></div>
-        <div class="detail-box"><strong>Code</strong><span>Program robot to complete the map with actions at each stop</span></div>
-      </div>
-      <div class="assessment-box"><strong>Exit Ticket:</strong> Draw your map. What is the hardest obstacle?</div>
-    </div>
-
-    <div class="week-card t3">
-      <div class="week-header"><span class="week-num">Week 22: Debugging Masters</span><span style="color:#d69e00;font-weight:700;">🐛 Fix</span></div>
-      <div class="week-topic">Advanced debugging: finding hidden problems</div>
-      <div class="week-details">
-        <div class="detail-box"><strong>Learning Objective</strong><span>Students identify and fix 2 bugs in a provided program</span></div>
-        <div class="detail-box"><strong>Activity</strong><span>"Bug Hunt Challenge" — 3 programs with sneaky bugs. Race to find and fix them all.</span></div>
-        <div class="detail-box"><strong>Build</strong><span>Test robots on adventure maps to find build bugs too</span></div>
-        <div class="detail-box"><strong>Code</strong><span>Debug provided programs. Document what was wrong and how you fixed it.</span></div>
-      </div>
-      <div class="assessment-box"><strong>Exit Ticket:</strong> What is your best debugging trick? Share with a partner.</div>
-    </div>
-
-    <div class="week-card t3">
-      <div class="week-header"><span class="week-num">Week 23: Story Sequencing</span><span style="color:#d69e00;font-weight:700;">📚 Literacy</span></div>
-      <div class="week-topic">Connecting coding sequences to story structure (beginning, middle, end)</div>
-      <div class="week-details">
-        <div class="detail-box"><strong>Learning Objective</strong><span>Students map a story's beginning, middle, and end to robot code blocks</span></div>
-        <div class="detail-box"><strong>Activity</strong><span>"Code a Fairy Tale" — choose a fairy tale, break into 3 parts, code each part</span></div>
-        <div class="detail-box"><strong>Build</strong><span>Build key story props (castle, forest, bridge)</span></div>
-        <div class="detail-box"><strong>Code</strong><span>Beginning: setup. Middle: challenge. End: resolution. Each with lights/sounds.</span></div>
-      </div>
-      <div class="assessment-box"><strong>Exit Ticket:</strong> What happens in the BEGINNING of your story? What about the END?</div>
-    </div>
-
-    <div class="week-card t3">
-      <div class="week-header"><span class="week-num">Week 24: Partner Stories</span><span style="color:#d69e00;font-weight:700;">🤝 Collaborate</span></div>
-      <div class="week-topic">Creating stories with two robots interacting</div>
-      <div class="week-details">
-        <div class="detail-box"><strong>Learning Objective</strong><span>Students program two robots to interact in a shared story</span></div>
-        <div class="detail-box"><strong>Activity</strong><span>"Robot Play" — two robots meet, talk (beep), and go on an adventure together</span></div>
-        <div class="detail-box"><strong>Build</strong><span>Two distinct robot characters</span></div>
-        <div class="detail-box"><strong>Code</strong><span>Robot A moves → beeps → Robot B responds → moves → beeps back</span></div>
-      </div>
-      <div class="assessment-box"><strong>Exit Ticket:</strong> What does YOUR robot say to your partner's robot?</div>
-    </div>
-
-    <div class="week-card t3">
-      <div class="week-header"><span class="week-num">Week 25: Sound Effects</span><span style="color:#d69e00;font-weight:700;">🔊 Create</span></div>
-      <div class="week-topic">Creating rich soundscapes for robot stories</div>
-      <div class="week-details">
-        <div class="detail-box"><strong>Learning Objective</strong><span>Students layer 3+ different sounds to create a scene atmosphere</span></div>
-        <div class="detail-box"><strong>Activity</strong><span>"Sound Story" — forest scene: bird chirp + wind + footsteps. City scene: car + horn + people.</span></div>
-        <div class="detail-box"><strong>Build</strong><span>Add environmental props to story setting</span></div>
-        <div class="detail-box"><strong>Code</strong><span>Sequence of sounds with pauses to create rhythm and mood</span></div>
-      </div>
-      <div class="assessment-box"><strong>Exit Ticket:</strong> What 3 sounds did you use? What scene do they create?</div>
-    </div>
-
-    <div class="week-card t3">
-      <div class="week-header"><span class="week-num">Week 26: Story Rehearsal</span><span style="color:#d69e00;font-weight:700;">🎤 Practice</span></div>
-      <div class="week-topic">Practicing the full story performance</div>
-      <div class="week-details">
-        <div class="detail-box"><strong>Learning Objective</strong><span>Students perform their full robot story smoothly from start to finish</span></div>
-        <div class="detail-box"><strong>Activity</strong><span>"Dress Rehearsal" — full performance with narrator, props, and robot. Time: 3 minutes.</span></div>
-        <div class="detail-box"><strong>Build</strong><span>Final props and backdrop</span></div>
-        <div class="detail-box"><strong>Code</strong><span>Final program with backup plan if something goes wrong</span></div>
-      </div>
-      <div class="assessment-box"><strong>Exit Ticket:</strong> What is the most exciting part of your story?</div>
-    </div>
-
-    <div class="week-card t3">
-      <div class="week-header"><span class="week-num">Week 27: Peer Feedback</span><span style="color:#d69e00;font-weight:700;">💬 Review</span></div>
-      <div class="week-topic">Giving and receiving constructive feedback</div>
-      <div class="week-details">
-        <div class="detail-box"><strong>Learning Objective</strong><span>Students give 1 compliment and 1 suggestion to another team's story</span></div>
-        <div class="detail-box"><strong>Activity</strong><span>"Feedback Circle" — watch 3 stories, write 2 stars and 1 wish for each</span></div>
-        <div class="detail-box"><strong>Build</strong><span>Make 1 improvement based on feedback</span></div>
-        <div class="detail-box"><strong>Code</strong><span>Adjust timing or add one new effect</span></div>
-      </div>
-      <div class="assessment-box"><strong>Exit Ticket:</strong> What feedback will you use? What will you ignore and why?</div>
-    </div>
-
-    <div class="week-card t3">
-      <div class="week-header"><span class="week-num">Week 28: Story Theater Festival</span><span style="color:#d69e00;font-weight:700;">🏆 Showcase</span></div>
-      <div class="week-topic">End-of-term story performances for the school</div>
-      <div class="week-details">
-        <div class="detail-box"><strong>Learning Objective</strong><span>Students perform confidently in front of an audience</span></div>
-        <div class="detail-box"><strong>Activity</strong><span>"Story Theater Festival" — invite parents or another grade. Full performances with programs.</span></div>
-        <div class="detail-box"><strong>Build</strong><span>Stage setup with backdrops</span></div>
-        <div class="detail-box"><strong>Code</strong><span>Live performances</span></div>
-      </div>
-      <div class="assessment-box"><strong>Assessment:</strong> Audience applause vote + teacher rubric + self-reflection drawing.</div>
-    </div>
-  </div>
-
-  <!-- TERM 4: Young Inventors Fair -->
-  <div class="term-section">
-    <div class="term-header term-4">
-      <span class="term-badge">TERM 4</span>
-      <span class="term-title">Young Inventors Fair (Weeks 29–36)</span>
-    </div>
-
-    <div class="week-card t4">
-      <div class="week-header"><span class="week-num">Week 29: Problem Finding</span><span style="color:#a78bfa;font-weight:700;">🔍 Discover</span></div>
-      <div class="week-topic">Identifying problems at school or home that could be solved with LEGO</div>
-      <div class="week-details">
-        <div class="detail-box"><strong>Learning Objective</strong><span>Students identify and describe one problem they experience at school or home</span></div>
-        <div class="detail-box"><strong>Activity</strong><span>"Problem Storm" — brainstorm 10 problems in 3 minutes. Share and group similar ones.</span></div>
-        <div class="detail-box"><strong>Build</strong><span>None — planning week</span></div>
-        <div class="detail-box"><strong>Code</strong><span>None — planning week</span></div>
-      </div>
-      <div class="assessment-box"><strong>Exit Ticket:</strong> What is ONE problem you have at school? Write it in one sentence.</div>
-    </div>
-
-    <div class="week-card t4">
-      <div class="week-header"><span class="week-num">Week 30: Idea Generation</span><span style="color:#a78bfa;font-weight:700;">💡 Brainstorm</span></div>
-      <div class="week-topic">Brainstorming multiple solutions to one problem</div>
-      <div class="week-details">
-        <div class="detail-box"><strong>Learning Objective</strong><span>Students sketch 3 different solutions to their chosen problem</span></div>
-        <div class="detail-box"><strong>Activity</strong><span>"3 Ideas in 10 Minutes" — quick sketches, no erasing, no perfection. Quantity over quality.</span></div>
-        <div class="detail-box"><strong>Build</strong><span>None — sketching week</span></div>
-        <div class="detail-box"><strong>Code</strong><span>None — sketching week</span></div>
-      </div>
-      <div class="assessment-box"><strong>Exit Ticket:</strong> Draw your 3 ideas. Put a star next to your favorite one.</div>
-    </div>
-
-    <div class="week-card t4">
-      <div class="week-header"><span class="week-num">Week 31: Choose & Plan</span><span style="color:#a78bfa;font-weight:700;">📐 Design</span></div>
-      <div class="week-topic">Selecting the best idea and creating a detailed plan</div>
-      <div class="week-details">
-        <div class="detail-box"><strong>Learning Objective</strong><span>Students complete a design plan with problem, solution, materials, and steps</span></div>
-        <div class="detail-box"><strong>Activity</strong><span>"Invention Plan" — fill in template: My Problem → My Idea → Materials I Need → Steps to Build</span></div>
-        <div class="detail-box"><strong>Build</strong><span>Begin prototype based on approved plan</span></div>
-        <div class="detail-box"><strong>Code</strong><span>Plan icon block sequence</span></div>
-      </div>
-      <div class="assessment-box"><strong>Exit Ticket:</strong> Show your plan to your teacher for approval stamp.</div>
-    </div>
-
-    <div class="week-card t4">
-      <div class="week-header"><span class="week-num">Week 32: Prototype Build</span><span style="color:#a78bfa;font-weight:700;">🔨 Build</span></div>
-      <div class="week-topic">Building the first version of the invention</div>
-      <div class="week-details">
-        <div class="detail-box"><strong>Learning Objective</strong><span>Students build a working prototype that addresses their identified problem</span></div>
-        <div class="detail-box"><strong>Activity</strong><span>"Build Sprint" — 25 minutes of focused building. Timer visible. No talking, just building.</span></div>
-        <div class="detail-box"><strong>Build</strong><span>Complete prototype structure</span></div>
-        <div class="detail-box"><strong>Code</strong><span>Basic motor or light test</span></div>
-      </div>
-      <div class="assessment-box"><strong>Check-in:</strong> Does your prototype look like your plan? What changed?</div>
-    </div>
-
-    <div class="week-card t4">
-      <div class="week-header"><span class="week-num">Week 33: Test & Fix</span><span style="color:#a78bfa;font-weight:700;">🧪 Test</span></div>
-      <div class="week-topic">Testing the invention and making improvements</div>
-      <div class="week-details">
-        <div class="detail-box"><strong>Learning Objective</strong><span>Students test their invention 3 times and make at least 2 improvements</span></div>
-        <div class="detail-box"><strong>Activity</strong><span>"Test & Improve Loop" — test, note problem, fix, test again. Repeat 3 times.</span></div>
-        <div class="detail-box"><strong>Build</strong><span>Strengthen weak points, adjust size or shape</span></div>
-        <div class="detail-box"><strong>Code</strong><span>Refine program timing and effects</span></div>
-      </div>
-      <div class="assessment-box"><strong>Exit Ticket:</strong> What was the biggest problem you fixed? How did you fix it?</div>
-    </div>
-
-    <div class="week-card t4">
-      <div class="week-header"><span class="week-num">Week 34: Poster Creation</span><span style="color:#a78bfa;font-weight:700;">🎨 Create</span></div>
-      <div class="week-topic">Creating a display poster for the invention</div>
-      <div class="week-details">
-        <div class="detail-box"><strong>Learning Objective</strong><span>Students create a poster showing Problem → Idea → Build → Test → Result</span></div>
-        <div class="detail-box"><strong>Activity</strong><span>"Poster Party" — large paper, markers, photos of build process, before/after drawings</span></div>
-        <div class="detail-box"><strong>Build</strong><span>Final invention polish</span></div>
-        <div class="detail-box"><strong>Code</strong><span>Final program with backup</span></div>
-      </div>
-      <div class="assessment-box"><strong>Exit Ticket:</strong> What will you say when someone asks "What problem does this solve?"</div>
-    </div>
-
-    <div class="week-card t4">
-      <div class="week-header"><span class="week-num">Week 35: Pitch Practice</span><span style="color:#a78bfa;font-weight:700;">🎤 Rehearse</span></div>
-      <div class="week-topic">Practicing the 2-minute invention pitch</div>
-      <div class="week-details">
-        <div class="detail-box"><strong>Learning Objective</strong><span>Students deliver a clear 2-minute pitch with demonstration</span></div>
-        <div class="detail-box"><strong>Activity</strong><span>"Shark Tank Jr." — practice pitch with classmates as "judges." Timer: 2 minutes strict.</span></div>
-        <div class="detail-box"><strong>Build</strong><span>Final adjustments</span></div>
-        <div class="detail-box"><strong>Code</strong><span>Reliability test — does it work 5 times in a row?</span></div>
-      </div>
-      <div class="assessment-box"><strong>Exit Ticket:</strong> Practice your opening line 5 times. Time yourself.</div>
-    </div>
-
-    <div class="week-card t4">
-      <div class="week-header"><span class="week-num">Week 36: Young Inventors Fair!</span><span style="color:#a78bfa;font-weight:700;">🏆 Celebration</span></div>
-      <div class="week-topic">Year-end invention fair with parents and judges</div>
-      <div class="week-details">
-        <div class="detail-box"><strong>Learning Objective</strong><span>Students present confidently and celebrate their year of learning</span></div>
-        <div class="detail-box"><strong>Activity</strong><span>"Inventors Fair" — parents invited, 2-minute pitches, poster viewing, invention demos, certificates</span></div>
-        <div class="detail-box"><strong>Build</strong><span>Display setup</span></div>
-        <div class="detail-box"><strong>Code</strong><span>Live demonstrations</span></div>
-      </div>
-      <div class="assessment-box"><strong>Final Reflection:</strong> "I used to think... Now I think..." Complete the sentence.</div>
-    </div>
-  </div>
-
-  <div class="project-banner">
-    <h3>📅 Quick Reference: Grade 2 Year at a Glance</h3>
-    <p style="font-size:1.1em; margin-top:10px;">Term 1: Amusement Park Engineering → Term 2: Nature & Animal Rescue → Term 3: Advanced Storytelling → Term 4: Young Inventors Fair</p>
-  </div>
+<!-- TERM 1 -->
+<div class="term-header">
+<h2>TERM 1: Amusement Park Adventures</h2>
+<p>Weeks 1–9 — Building and programming amusement park rides with increasing complexity</p>
 </div>
-<button class="print-btn" onclick="window.print()">🖨️ Print This Plan</button>
+
+<div class="week">
+<div class="week-header">
+<h3>Week 1: Welcome Back to Robotics!</h3>
+<span class="week-tag">🚀 Launch</span>
+</div>
+<div class="section"><strong>LEARNING OBJECTIVE</strong> Students review SPIKE Essential components and set team roles for the year.</div>
+<div class="section"><strong>ACTIVITY</strong> "Robot Refresh" — quick scavenger hunt to find and name parts. Review safety and care rules.</div>
+<div class="section"><strong>BUILD</strong> Rebuild the driving base from memory with minimal instructions.</div>
+<div class="section"><strong>CODE</strong> Review program: light up rainbow, move forward, beep, return.</div>
+<div class="exit-ticket"><strong>EXIT TICKET:</strong> Name 3 parts of the SPIKE hub. What is your team role this year?</div>
+<div class="materials"><strong>MATERIALS:</strong> SPIKE Essential sets, hub chargers, team role cards, name tags.</div>
+</div>
+
+<div class="week">
+<div class="week-header">
+<h3>Week 2: Icon Block Review & New Blocks</h3>
+<span class="week-tag">💻 Coding</span>
+</div>
+<div class="section"><strong>LEARNING OBJECTIVE</strong> Students review icon blocks and learn new blocks (loop, sensor, random).</div>
+<div class="section"><strong>ACTIVITY</strong> "Block Bingo" — match icon blocks to their meanings. Introduce the loop block with a dance.</div>
+<div class="section"><strong>BUILD</strong> Add a simple attachment to the driving base (flag, bumper, or basket).</div>
+<div class="section"><strong>CODE</strong> Program: repeat 3 times [move forward, turn right, beep].</div>
+<div class="exit-ticket"><strong>EXIT TICKET:</strong> What does the loop block do? How many times did your robot repeat?</div>
+<div class="materials"><strong>MATERIALS:</strong> SPIKE Essential sets, block bingo cards, loop demonstration.</div>
+</div>
+
+<div class="week">
+<div class="week-header">
+<h3>Week 3: Ferris Wheel</h3>
+<span class="week-tag">🎡 Build</span>
+</div>
+<div class="section"><strong>LEARNING OBJECTIVE</strong> Students build a rotating Ferris wheel using a motor and program it to spin.</div>
+<div class="section"><strong>ACTIVITY</strong> "Wheel Build" — follow instructions to build a Ferris wheel. Add mini-figures as passengers.</div>
+<div class="section"><strong>BUILD</strong> Build a stable Ferris wheel with a central motor axle and 4-6 passenger cars.</div>
+<div class="section"><strong>CODE</strong> Program: spin slowly for 5 seconds, stop, play carnival music, spin the other way.</div>
+<div class="exit-ticket"><strong>EXIT TICKET:</strong> How does the motor make the wheel spin? What would happen without the axle?</div>
+<div class="materials"><strong>MATERIALS:</strong> SPIKE Essential sets, mini-figures, Ferris wheel instruction cards.</div>
+</div>
+
+<div class="week">
+<div class="week-header">
+<h3>Week 4: Roller Coaster</h3>
+<span class="week-tag">🎢 Build</span>
+</div>
+<div class="section"><strong>LEARNING OBJECTIVE</strong> Students build a simple roller coaster car and program it to climb and descend.</div>
+<div class="section"><strong>ACTIVITY</strong> "Coaster Challenge" — build a car that moves up a ramp and down the other side using motor power.</div>
+<div class="section"><strong>BUILD</strong> Build a roller coaster car with wheels. Create a ramp track using cardboard or books.</div>
+<div class="section"><strong>CODE</strong> Program: move up ramp (fast), pause at top, move down ramp (slow with brakes), stop.</div>
+<div class="exit-ticket"><strong>EXIT TICKET:</strong> Why does the car need to go fast to get up the ramp? What happens if it goes too slow?</div>
+<div class="materials"><strong>MATERIALS:</strong> SPIKE Essential sets, cardboard ramps, books for height, measuring tape.</div>
+</div>
+
+<div class="week">
+<div class="week-header">
+<h3>Week 5: Bumper Cars</h3>
+<span class="week-tag">🚗 Build</span>
+</div>
+<div class="section"><strong>LEARNING OBJECTIVE</strong> Students build bumper cars and program them to move randomly and bump safely.</div>
+<div class="section"><strong>ACTIVITY</strong> "Bumper Arena" — in pairs, build bumper cars and program them to move around and bump gently.</div>
+<div class="section"><strong>BUILD</strong> Build sturdy bumper cars with soft bumpers (rubber bands or foam).</div>
+<div class="section"><strong>CODE</strong> Program: move forward 2 seconds, turn random direction, move forward, beep on bump (using sensor or timer).</div>
+<div class="exit-ticket"><strong>EXIT TICKET:</strong> What makes a good bumper car? Why do they need soft bumpers?</div>
+<div class="materials"><strong>MATERIALS:</strong> SPIKE Essential sets, rubber bands, foam pieces, bumper arena boundary.</div>
+</div>
+
+<div class="week">
+<div class="week-header">
+<h3>Week 6: Merry-Go-Round</h3>
+<span class="week-tag">🎠 Build</span>
+</div>
+<div class="section"><strong>LEARNING OBJECTIVE</strong> Students build a merry-go-round with multiple moving animals.</div>
+<div class="section"><strong>ACTIVITY</strong> "Carousel Build" — build a spinning platform with 4 animal figures that go up and down.</div>
+<div class="section"><strong>BUILD</strong> Build a merry-go-round with a central motor, rotating platform, and animal figures.</div>
+<div class="section"><strong>CODE</strong> Program: spin with music, stop, animals make sounds, spin again.</div>
+<div class="exit-ticket"><strong>EXIT TICKET:</strong> How is a merry-go-round different from a Ferris wheel? Which do you like better?</div>
+<div class="materials"><strong>MATERIALS:</strong> SPIKE Essential sets, animal figures, music note cards.</div>
+</div>
+
+<div class="week">
+<div class="week-header">
+<h3>Week 7: Amusement Park Lights</h3>
+<span class="week-tag">💡 Create</span>
+</div>
+<div class="section"><strong>LEARNING OBJECTIVE</strong> Students create elaborate light shows for their amusement park rides.</div>
+<div class="section"><strong>ACTIVITY</strong> "Light Spectacular" — program complex light patterns for each ride: Ferris wheel, roller coaster, bumper cars, merry-go-round.</div>
+<div class="section"><strong>BUILD</strong> Add light decorations to all rides using extra bricks and reflective materials.</div>
+<div class="section"><strong>CODE</strong> Program: each ride has a unique light pattern (rainbow, flashing, chasing, fading).</div>
+<div class="exit-ticket"><strong>EXIT TICKET:</strong> Design a new light pattern. Draw it using colored dots.</div>
+<div class="materials"><strong>MATERIALS:</strong> SPIKE Essential sets, reflective tape, colored paper, light pattern templates.</div>
+</div>
+
+<div class="week">
+<div class="week-header">
+<h3>Week 8: Project Planning — My Amusement Park</h3>
+<span class="week-tag">📋 Plan</span>
+</div>
+<div class="section"><strong>LEARNING OBJECTIVE</strong> Students plan a mini amusement park with 2-3 rides and a connecting path.</div>
+<div class="section"><strong>ACTIVITY</strong> "Park Design" — in teams of 3, sketch a park layout. Decide which rides to include and how they connect.</div>
+<div class="section"><strong>BUILD</strong> Begin building the park base and first ride.</div>
+<div class="section"><strong>CODE</strong> Plan the sequence: which ride goes first, what lights and sounds play, how long each runs.</div>
+<div class="exit-ticket"><strong>EXIT TICKET:</strong> Draw your park layout. What 2 rides will you build? What connects them?</div>
+<div class="materials"><strong>MATERIALS:</strong> SPIKE Essential sets, park layout templates, sketch paper.</div>
+</div>
+
+<div class="week">
+<div class="week-header">
+<h3>Week 9: Amusement Park Showcase</h3>
+<span class="week-tag">🏆 Showcase</span>
+</div>
+<div class="section"><strong>LEARNING OBJECTIVE</strong> Students present their mini amusement park and explain how each ride works.</div>
+<div class="section"><strong>ACTIVITY</strong> "Park Opening" — teams set up their parks. Visitors walk through and press buttons to start each ride.</div>
+<div class="section"><strong>BUILD</strong> Final park setup with all rides, paths, and decorations.</div>
+<div class="section"><strong>CODE</strong> Final test runs. Ensure all programs work when visitors interact.</div>
+<div class="assessment"><strong>ASSESSMENT:</strong> Peer rubric for creativity, functionality, and teamwork. Self-reflection: "What was the hardest ride to build?"</div>
+<div class="materials"><strong>MATERIALS:</strong> SPIKE Essential sets, park display area, peer rubrics, visitor buttons.</div>
+</div>
+
+<!-- TERM 2 -->
+<div class="term-header">
+<h2>TERM 2: Nature Science Explorers</h2>
+<p>Weeks 10–18 — Exploring science concepts through robot models of nature</p>
+</div>
+
+<div class="week">
+<div class="week-header">
+<h3>Week 10: Weather Watcher Robot</h3>
+<span class="week-tag">🌤️ Science</span>
+</div>
+<div class="section"><strong>LEARNING OBJECTIVE</strong> Students build a robot that represents different weather conditions.</div>
+<div class="section"><strong>ACTIVITY</strong> "Weather Bots" — build robots for sun (bright yellow light), rain (blue light + dripping sound), snow (white light + slow moves), wind (fast spinning).</div>
+<div class="section"><strong>BUILD</strong> Build 4 simple weather robots or one robot with changeable features.</div>
+<div class="section"><strong>CODE</strong> Program each weather mode with matching lights, sounds, and movements.</div>
+<div class="exit-ticket"><strong>EXIT TICKET:</strong> Which weather robot was your favorite? Why?</div>
+<div class="materials"><strong>MATERIALS:</strong> SPIKE Essential sets, weather picture cards, sound effect cards.</div>
+</div>
+
+<div class="week">
+<div class="week-header">
+<h3>Week 11: Plant Life Cycle</h3>
+<span class="week-tag">🌱 Science</span>
+</div>
+<div class="section"><strong>LEARNING OBJECTIVE</strong> Students program a robot to show the stages of a plant's life cycle.</div>
+<div class="section"><strong>ACTIVITY</strong> "Life Cycle Bot" — program the robot to act out seed, sprout, plant, flower, and seed again.</div>
+<div class="section"><strong>BUILD</strong> Build a flower that opens using a motor. Add leaves and stem.</div>
+<div class="section"><strong>CODE</strong> Program: seed (small, dark), sprout (green, small move), plant (taller, more green), flower (opens, rainbow), seed (closes, dark).</div>
+<div class="exit-ticket"><strong>EXIT TICKET:</strong> Draw the 5 stages of your plant's life. Label each one.</div>
+<div class="materials"><strong>MATERIALS:</strong> SPIKE Essential sets, plant life cycle cards, green bricks.</div>
+</div>
+
+<div class="week">
+<div class="week-header">
+<h3>Week 12: Water Cycle</h3>
+<span class="week-tag">💧 Science</span>
+</div>
+<div class="section"><strong>LEARNING OBJECTIVE</strong> Students build a model showing evaporation, condensation, and precipitation.</div>
+<div class="section"><strong>ACTIVITY</strong> "Water Cycle Model" — build a landscape with a "lake" (blue paper), "clouds" (cotton), and program rain to fall (blue lights dropping).</div>
+<div class="section"><strong>BUILD</strong> Build a landscape base with a moving cloud (motor) and rain drops (lights).</div>
+<div class="section"><strong>CODE</strong> Program: cloud moves over lake, blue lights "rain" down, cloud returns, cycle repeats.</div>
+<div class="exit-ticket"><strong>EXIT TICKET:</strong> What are the 3 parts of the water cycle? How does your robot show each one?</div>
+<div class="materials"><strong>MATERIALS:</strong> SPIKE Essential sets, blue paper, cotton balls, landscape materials.</div>
+</div>
+
+<div class="week">
+<div class="week-header">
+<h3>Week 13: Animal Rescue Team</h3>
+<span class="week-tag">🐾 Build</span>
+</div>
+<div class="section"><strong>LEARNING OBJECTIVE</strong> Students build rescue robots for different animals in different habitats.</div>
+<div class="section"><strong>ACTIVITY</strong> "Habitat Rescue" — build a robot that can reach into a "cave" (box) or climb a "tree" (ramp) to rescue a mini animal.</div>
+<div class="section"><strong>BUILD</strong> Build a rescue vehicle with an arm, ladder, or grabber attachment.</div>
+<div class="section"><strong>CODE</strong> Program: approach habitat, extend rescue tool, retrieve animal, return to base, celebration.</div>
+<div class="exit-ticket"><strong>EXIT TICKET:</strong> What animal did you rescue? How did your robot reach it?</div>
+<div class="materials"><strong>MATERIALS:</strong> SPIKE Essential sets, mini animals, boxes for caves, ramps for trees.</div>
+</div>
+
+<div class="week">
+<div class="week-header">
+<h3>Week 14: Bug Bots</h3>
+<span class="week-tag">🐛 Build</span>
+</div>
+<div class="section"><strong>LEARNING OBJECTIVE</strong> Students build robots that move like insects (crawling, flying, wriggling).</div>
+<div class="section"><strong>ACTIVITY</strong> "Insect Movement" — choose an insect (ant, butterfly, worm) and build a robot that moves like it.</div>
+<div class="section"><strong>BUILD</strong> Build an insect robot with multiple legs, wings, or segments that move.</div>
+<div class="section"><strong>CODE</strong> Program: insect movement pattern (crawl, flutter, wiggle) with matching sounds.</div>
+<div class="exit-ticket"><strong>EXIT TICKET:</strong> What insect did you build? How does it move differently from your driving base?</div>
+<div class="materials"><strong>MATERIALS:</strong> SPIKE Essential sets, insect picture cards, movement pattern guides.</div>
+</div>
+
+<div class="week">
+<div class="week-header">
+<h3>Week 15: Bird Bots</h3>
+<span class="week-tag">🐦 Build</span>
+</div>
+<div class="section"><strong>LEARNING OBJECTIVE</strong> Students build robots that represent birds and their behaviors.</div>
+<div class="section"><strong>ACTIVITY</strong> "Bird Behaviors" — build a bird robot that can "peck" (motorized beak), "fly" (flap wings), and "sing" (sounds).</div>
+<div class="section"><strong>BUILD</strong> Build a bird with flapping wings (motor) and a moving beak (motor or lever).</div>
+<div class="section"><strong>CODE</strong> Program: wake up (sound), peck 3 times, flap wings, sing, rest.</div>
+<div class="exit-ticket"><strong>EXIT TICKET:</strong> What bird did you build? What does it do that real birds do?</div>
+<div class="materials"><strong>MATERIALS:</strong> SPIKE Essential sets, bird picture cards, feather craft supplies.</div>
+</div>
+
+<div class="week">
+<div class="week-header">
+<h3>Week 16: Ocean Explorers</h3>
+<span class="week-tag">🐠 Build</span>
+</div>
+<div class="section"><strong>LEARNING OBJECTIVE</strong> Students build sea creature robots and program them to explore an "ocean."</div>
+<div class="section"><strong>ACTIVITY</strong> "Underwater Adventure" — build a fish, turtle, or octopus robot. Program it to move through the "ocean" (blue paper on floor).</div>
+<div class="section"><strong>BUILD</strong> Build a sea creature with swimming motion (tail wag, fin flap, or tentacle wave).</div>
+<div class="section"><strong>CODE</strong> Program: swim forward, dive (light dims), surface (light brightens), bubble sounds.</div>
+<div class="exit-ticket"><strong>EXIT TICKET:</strong> What sea creature did you build? How does it move in the water?</div>
+<div class="materials"><strong>MATERIALS:</strong> SPIKE Essential sets, blue paper ocean, sea creature cards.</div>
+</div>
+
+<div class="week">
+<div class="week-header">
+<h3>Week 17: Project Planning — Nature Expo</h3>
+<span class="week-tag">📋 Plan</span>
+</div>
+<div class="section"><strong>LEARNING OBJECTIVE</strong> Students plan a nature expo display combining weather, plants, animals, and ocean life.</div>
+<div class="section"><strong>ACTIVITY</strong> "Expo Planning" — in groups, choose a nature theme and plan a display with 2-3 robot models.</div>
+<div class="section"><strong>BUILD</strong> Begin building the main models and backdrop.</div>
+<div class="section"><strong>CODE</strong> Plan the program sequence for the display. What happens first, next, last?</div>
+<div class="exit-ticket"><strong>EXIT TICKET:</strong> What is your group's nature theme? What robots will you show?</div>
+<div class="materials"><strong>MATERIALS:</strong> SPIKE Essential sets, expo planning templates, backdrop materials.</div>
+</div>
+
+<div class="week">
+<div class="week-header">
+<h3>Week 18: Nature Science Expo</h3>
+<span class="week-tag">🏆 Showcase</span>
+</div>
+<div class="section"><strong>LEARNING OBJECTIVE</strong> Students present their nature science models and explain the science behind them.</div>
+<div class="section"><strong>ACTIVITY</strong> "Nature Expo" — groups set up displays. Visitors walk through and ask questions. Students explain the science.</div>
+<div class="section"><strong>BUILD</strong> Final display setup with all models, backdrops, and labels.</div>
+<div class="section"><strong>CODE</strong> Final test runs. Programs running on display.</div>
+<div class="assessment"><strong>ASSESSMENT:</strong> Peer + teacher rubric for scientific accuracy, creativity, and presentation. Self-reflection: "What did you learn about nature?"</div>
+<div class="materials"><strong>MATERIALS:</strong> SPIKE Essential sets, display labels, peer rubrics, science fact cards.</div>
+</div>
+
+<!-- TERM 3 -->
+<div class="term-header">
+<h2>TERM 3: Animal Rescue & Inventions</h2>
+<p>Weeks 19–27 — Creative problem solving through animal rescue missions and invention challenges</p>
+</div>
+
+<div class="week">
+<div class="week-header">
+<h3>Week 19: Rescue Mission Planning</h3>
+<span class="week-tag">🔍 Discover</span>
+</div>
+<div class="section"><strong>LEARNING OBJECTIVE</strong> Students identify problems animals face and plan rescue solutions.</div>
+<div class="section"><strong>ACTIVITY</strong> "Animal Problems" — discuss: animals get stuck, lost, hurt, or hungry. How can robots help?</div>
+<div class="section"><strong>BUILD</strong> None — planning and discussion. Sketch rescue robot ideas.</div>
+<div class="section"><strong>CODE</strong> None — planning week.</div>
+<div class="exit-ticket"><strong>EXIT TICKET:</strong> What animal problem do you want to solve? Draw your rescue robot idea.</div>
+<div class="materials"><strong>MATERIALS:</strong> Animal problem picture cards, sketch paper, rescue scenario cards.</div>
+</div>
+
+<div class="week">
+<div class="week-header">
+<h3>Week 20: Stuck Animal Rescue</h3>
+<span class="week-tag">🚁 Build</span>
+</div>
+<div class="section"><strong>LEARNING OBJECTIVE</strong> Students build a robot that can reach and free a stuck animal.</div>
+<div class="section"><strong>ACTIVITY</strong> "Free the Animal" — an animal is stuck in a "hole" (cup) or "mud" (sticky tape). Build a robot to reach in and pull it out.</div>
+<div class="section"><strong>BUILD</strong> Build a rescue robot with a long arm, hook, or grabber.</div>
+<div class="section"><strong>CODE</strong> Program: approach carefully, extend arm, grab animal, pull back, return to safety.</div>
+<div class="exit-ticket"><strong>EXIT TICKET:</strong> How did your robot reach the animal? What was hard about the rescue?</div>
+<div class="materials"><strong>MATERIALS:</strong> SPIKE Essential sets, small animals, cups, tape, rescue challenge cards.</div>
+</div>
+
+<div class="week">
+<div class="week-header">
+<h3>Week 21: Lost Animal Finder</h3>
+<span class="week-tag">🔍 Build</span>
+</div>
+<div class="section"><strong>LEARNING OBJECTIVE</strong> Students build a robot that searches and finds a lost animal.</div>
+<div class="section"><strong>ACTIVITY</strong> "Search & Find" — hide a small animal in the classroom. Program the robot to search a pattern and "alert" when it finds the animal.</div>
+<div class="section"><strong>BUILD</strong> Build a search robot with a sensor or just a search pattern.</div>
+<div class="section"><strong>CODE</strong> Program: move in search pattern (square spiral), when near animal (or after set path), play alert sound and light.</div>
+<div class="exit-ticket"><strong>EXIT TICKET:</strong> What search pattern did your robot use? Did it find the animal?</div>
+<div class="materials"><strong>MATERIALS:</strong> SPIKE Essential sets, small animals, search area boundaries.</div>
+</div>
+
+<div class="week">
+<div class="week-header">
+<h3>Week 22: Animal Feeder</h3>
+<span class="week-tag">🍎 Build</span>
+</div>
+<div class="section"><strong>LEARNING OBJECTIVE</strong> Students build a robot that delivers food to animals.</div>
+<div class="section"><strong>ACTIVITY</strong> "Feeding Time" — build a robot with a basket that carries "food" (small blocks) to different animal stations.</div>
+<div class="section"><strong>BUILD</strong> Build a delivery robot with a basket or tray attachment.</div>
+<div class="section"><strong>CODE</strong> Program: move to station 1, drop food (tilt or release), move to station 2, drop food, return.</div>
+<div class="exit-ticket"><strong>EXIT TICKET:</strong> How many animals did your robot feed? What would make it feed more?</div>
+<div class="materials"><strong>MATERIALS:</strong> SPIKE Essential sets, small blocks for food, animal station labels.</div>
+</div>
+
+<div class="week">
+<div class="week-header">
+<h3>Week 23: Animal Shelter Builder</h3>
+<span class="week-tag">🏠 Build</span>
+</div>
+<div class="section"><strong>LEARNING OBJECTIVE</strong> Students build a safe shelter for an animal using sturdy construction.</div>
+<div class="section"><strong>ACTIVITY</strong> "Safe Home" — build a shelter that protects a mini animal from wind (fan), rain (spray bottle), and sun (bright light).</div>
+<div class="section"><strong>BUILD</strong> Build a sturdy shelter with walls, roof, and door using bricks and craft materials.</div>
+<div class="section"><strong>CODE</strong> Program a "guard robot" that patrols around the shelter and checks on the animal.</div>
+<div class="exit-ticket"><strong>EXIT TICKET:</strong> How does your shelter protect the animal? What is the strongest part?</div>
+<div class="materials"><strong>MATERIALS:</strong> SPIKE Essential sets, craft materials, fan, spray bottle, flashlight.</div>
+</div>
+
+<div class="week">
+<div class="week-header">
+<h3>Week 24: Testing Rescue Robots</h3>
+<span class="week-tag">🧪 Test</span>
+</div>
+<div class="section"><strong>LEARNING OBJECTIVE</strong> Students test their rescue robots and identify what works and what needs improvement.</div>
+<div class="section"><strong>ACTIVITY</strong> "Rescue Test Lab" — test each rescue robot 3 times. Score: Did it complete the mission? Was it fast? Was it gentle?</div>
+<div class="section"><strong>BUILD</strong> Fix any broken parts. Strengthen weak connections.</div>
+<div class="section"><strong>CODE</strong> Debug programs. Test each step individually.</div>
+<div class="exit-ticket"><strong>EXIT TICKET:</strong> What worked best in your rescue robot? What will you improve?</div>
+<div class="materials"><strong>MATERIALS:</strong> SPIKE Essential sets, testing scorecards, sticky notes for fixes.</div>
+</div>
+
+<div class="week">
+<div class="week-header">
+<h3>Week 25: Improving Rescue Robots</h3>
+<span class="week-tag">🔄 Improve</span>
+</div>
+<div class="section"><strong>LEARNING OBJECTIVE</strong> Students make one major improvement to their rescue robot based on testing.</div>
+<div class="section"><strong>ACTIVITY</strong> "Upgrade Time" — choose one improvement (faster, stronger, gentler, more reliable). Rebuild and retest.</div>
+<div class="section"><strong>BUILD</strong> Make the chosen improvement. Take before and after photos.</div>
+<div class="section"><strong>CODE</strong> Update the program to match the improved build.</div>
+<div class="exit-ticket"><strong>EXIT TICKET:</strong> What did you improve? How did you test that it was better?</div>
+<div class="materials"><strong>MATERIALS:</strong> SPIKE Essential sets, cameras/tablets, improvement planning sheets.</div>
+</div>
+
+<div class="week">
+<div class="week-header">
+<h3>Week 26: Invention Fair Prep</h3>
+<span class="week-tag">📋 Plan</span>
+</div>
+<div class="section"><strong>LEARNING OBJECTIVE</strong> Students prepare a display about their rescue robot and the animal it helps.</div>
+<div class="section"><strong>ACTIVITY</strong> "Display Design" — create a sign with: animal name, the problem, your robot's solution, and a drawing.</div>
+<div class="section"><strong>BUILD</strong> Final touches on rescue robot. Ensure it is clean and sturdy.</div>
+<div class="section"><strong>CODE</strong> Final program test. Make sure it works every time.</div>
+<div class="exit-ticket"><strong>EXIT TICKET:</strong> What will you tell visitors about your rescue robot? Practice your sentence.</div>
+<div class="materials"><strong>MATERIALS:</strong> SPIKE Essential sets, display sign templates, markers, animal fact cards.</div>
+</div>
+
+<div class="week">
+<div class="week-header">
+<h3>Week 27: Animal Rescue Invention Fair</h3>
+<span class="week-tag">🏆 Showcase</span>
+</div>
+<div class="section"><strong>LEARNING OBJECTIVE</strong> Students present their rescue inventions and celebrate helping animals.</div>
+<div class="section"><strong>ACTIVITY</strong> "Rescue Fair" — set up displays. Visitors watch rescue demonstrations and learn about animals.</div>
+<div class="section"><strong>BUILD</strong> Display setup with robot, sign, and animal information.</div>
+<div class="section"><strong>CODE</strong> Live rescue demonstrations for visitors.</div>
+<div class="assessment"><strong>ASSESSMENT:</strong> Visitor feedback (smiley faces). Peer voting for "Most Creative Rescue," "Gentlest Robot," "Best Animal Helper." Self-reflection: "How did your robot help?"</div>
+<div class="materials"><strong>MATERIALS:</strong> SPIKE Essential sets, display signs, visitor feedback cards, voting ballots.</div>
+</div>
+
+<!-- TERM 4 -->
+<div class="term-header">
+<h2>TERM 4: Creative Inventions & Celebration</h2>
+<p>Weeks 28–36 — Open-ended invention challenges and year-end celebration</p>
+</div>
+
+<div class="week">
+<div class="week-header">
+<h3>Week 28: What Can We Invent?</h3>
+<span class="week-tag">💡 Discover</span>
+</div>
+<div class="section"><strong>LEARNING OBJECTIVE</strong> Students brainstorm invention ideas that solve real problems.</div>
+<div class="section"><strong>ACTIVITY</strong> "Invention Brainstorm" — look around the classroom and school. What problems can you find? What could a robot do to help?</div>
+<div class="section"><strong>BUILD</strong> None — brainstorming and sketching. Draw 3 invention ideas.</div>
+<div class="section"><strong>CODE</strong> None — planning week.</div>
+<div class="exit-ticket"><strong>EXIT TICKET:</strong> List 3 problems you found. Circle the one you want to solve with a robot.</div>
+<div class="materials"><strong>MATERIALS:</strong> Problem-finding clipboards, invention sketch paper, example invention cards.</div>
+</div>
+
+<div class="week">
+<div class="week-header">
+<h3>Week 29: My First Invention</h3>
+<span class="week-tag">🔨 Build</span>
+</div>
+<div class="section"><strong>LEARNING OBJECTIVE</strong> Students build a first prototype of their invention.</div>
+<div class="section"><strong>ACTIVITY</strong> "Rapid Build" — 30 minutes to build a rough version of your invention. No perfection, just function.</div>
+<div class="section"><strong>BUILD</strong> Build a rough prototype focusing on the main moving part.</div>
+<div class="section"><strong>CODE</strong> Program the basic movement. Test: does the main idea work?</div>
+<div class="exit-ticket"><strong>EXIT TICKET:</strong> What is your invention supposed to do? Did your prototype work?</div>
+<div class="materials"><strong>MATERIALS:</strong> SPIKE Essential sets, invention planning sheets, timers.</div>
+</div>
+
+<div class="week">
+<div class="week-header">
+<h3>Week 30: Testing Inventions</h3>
+<span class="week-tag">🧪 Test</span>
+</div>
+<div class="section"><strong>LEARNING OBJECTIVE</strong> Students test their inventions and collect feedback.</div>
+<div class="section"><strong>ACTIVITY</strong> "Invention Testing" — test your invention 3 times. Ask a partner: What works? What is confusing? What could be better?</div>
+<div class="section"><strong>BUILD</strong> Note any parts that break or don't work. Mark with sticky notes.</div>
+<div class="section"><strong>CODE</strong> Note any program steps that don't work as expected.</div>
+<div class="exit-ticket"><strong>EXIT TICKET:</strong> What was the best feedback you got? What will you change?</div>
+<div class="materials"><strong>MATERIALS:</strong> SPIKE Essential sets, feedback forms, sticky notes, testing checklists.</div>
+</div>
+
+<div class="week">
+<div class="week-header">
+<h3>Week 31: Improving Inventions</h3>
+<span class="week-tag">🔄 Improve</span>
+</div>
+<div class="section"><strong>LEARNING OBJECTIVE</strong> Students make improvements to their inventions based on feedback.</div>
+<div class="section"><strong>ACTIVITY</strong> "Make It Better" — choose the most important feedback and make that change. Rebuild and retest.</div>
+<div class="section"><strong>BUILD</strong> Make improvements. Strengthen, simplify, or add features.</div>
+<div class="section"><strong>CODE</strong> Update the program to match improvements.</div>
+<div class="exit-ticket"><strong>EXIT TICKET:</strong> What did you change? Why? Is it better now?</div>
+<div class="materials"><strong>MATERIALS:</strong> SPIKE Essential sets, improvement planning sheets, cameras.</div>
+</div>
+
+<div class="week">
+<div class="week-header">
+<h3>Week 32: Invention Polish</h3>
+<span class="week-tag">✨ Polish</span>
+</div>
+<div class="section"><strong>LEARNING OBJECTIVE</strong> Students add finishing touches to make their invention look complete and professional.</div>
+<div class="section"><strong>ACTIVITY</strong> "Detail Work" — add labels, colors, and decorations. Make it clear what the invention does just by looking at it.</div>
+<div class="section"><strong>BUILD</strong> Add colors, labels, and user-friendly features.</div>
+<div class="section"><strong>CODE</strong> Add startup sounds and lights. Make the program user-friendly.</div>
+<div class="exit-ticket"><strong>EXIT TICKET:</strong> What is the best thing about your invention now? What makes it easy to understand?</div>
+<div class="materials"><strong>MATERIALS:</strong> SPIKE Essential sets, labels, markers, colored tape, craft supplies.</div>
+</div>
+
+<div class="week">
+<div class="week-header">
+<h3>Week 33: Invention Fair Prep</h3>
+<span class="week-tag">📋 Plan</span>
+</div>
+<div class="section"><strong>LEARNING OBJECTIVE</strong> Students prepare to present their invention to an audience.</div>
+<div class="section"><strong>ACTIVITY</strong> "Presentation Practice" — practice saying: "My invention is called ___. It helps ___ by ___. Watch it work!"</div>
+<div class="section"><strong>BUILD</strong> Final display setup. Ensure invention is clean and works reliably.</div>
+<div class="section"><strong>CODE</strong> Final program test. Backup plan if something fails.</div>
+<div class="exit-ticket"><strong>EXIT TICKET:</strong> Practice your presentation sentence 3 times. Write it here.</div>
+<div class="materials"><strong>MATERIALS:</strong> SPIKE Essential sets, presentation prompt cards, timers.</div>
+</div>
+
+<div class="week">
+<div class="week-header">
+<h3>Week 34: Grade 2 Invention Fair</h3>
+<span class="week-tag">🏆 Showcase</span>
+</div>
+<div class="section"><strong>LEARNING OBJECTIVE</strong> Students present their inventions confidently to visitors.</div>
+<div class="section"><strong>ACTIVITY</strong> "Invention Fair" — set up around the room. Parents, teachers, and other classes visit. Students demonstrate and explain.</div>
+<div class="section"><strong>BUILD</strong> Display with invention, sign, and any props.</div>
+<div class="section"><strong>CODE</strong> Live demonstrations for visitors.</div>
+<div class="assessment"><strong>ASSESSMENT:</strong> Visitor feedback cards. Peer voting for "Most Creative," "Most Helpful," "Best Presentation." Teacher rubric for effort and growth.</div>
+<div class="materials"><strong>MATERIALS:</strong> SPIKE Essential sets, display signs, visitor feedback cards, voting ballots.</div>
+</div>
+
+<div class="week">
+<div class="week-header">
+<h3>Week 35: Reflection & Portfolio</h3>
+<span class="week-tag">📝 Document</span>
+</div>
+<div class="section"><strong>LEARNING OBJECTIVE</strong> Students reflect on their year and create a portfolio of their best work.</div>
+<div class="section"><strong>ACTIVITY</strong> "My Year in Robotics" — choose your 3 favorite builds from the year. Draw them and write one sentence about each.</div>
+<div class="section"><strong>BUILD</strong> None — reflection focus. Optional: rebuild your favorite model for display.</div>
+<div class="section"><strong>CODE</strong> None — reflection focus. Optional: show your favorite program.</div>
+<div class="exit-ticket"><strong>EXIT TICKET:</strong> What was your favorite thing you built this year? Why? What do you want to build in Grade 3?</div>
+<div class="materials"><strong>MATERIALS:</strong> Portfolio folders, drawing paper, photos from the year, markers.</div>
+</div>
+
+<div class="week">
+<div class="week-header">
+<h3>Week 36: Year-End Celebration</h3>
+<span class="week-tag">🎉 Finale</span>
+</div>
+<div class="section"><strong>LEARNING OBJECTIVE</strong> Students celebrate their achievements and set goals for Grade 3.</div>
+<div class="section"><strong>ACTIVITY</strong> "STEM Celebration" — slideshow of year photos, award ceremony, and free build time with all the kits.</div>
+<div class="section"><strong>BUILD</strong> Free build — create anything you want with spare time.</div>
+<div class="section"><strong>CODE</strong> Free exploration — try new blocks and combinations.</div>
+<div class="assessment"><strong>FINAL REFLECTION:</strong> "What are you most proud of this year? What skill did you improve the most? What are you excited to learn in Grade 3?"</div>
+<div class="materials"><strong>MATERIALS:</strong> Photo slideshow, certificates, spare bricks, free build challenges, refreshments.</div>
+</div>
+
+<div class="summary">
+<p><strong>📅 Quick Reference: Year at a Glance</strong></p>
+<p>Term 1: Amusement Park Adventures → Term 2: Nature Science Explorers → Term 3: Animal Rescue & Inventions → Term 4: Creative Inventions & Celebration</p>
+<p>36 Weeks • SPIKE Essential • Icon Blocks • 2026-2027 Academic Year</p>
+</div>
+
 </body>
 </html>
